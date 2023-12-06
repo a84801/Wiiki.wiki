@@ -18,4 +18,10 @@ _This text is italicized_
 
 + Thomas Jefferson
 
+1. George Washington
+
+1. John Adams
+
+1. Thomas Jefferson
+
 
