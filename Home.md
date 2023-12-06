@@ -18,12 +18,6 @@ _This text is italicized_
 
 + Thomas Jefferson
 
-1. George Washington
-
-1. John Adams
-
-1. Thomas Jefferson
-
 1. First list item
    - First nested list item
      - Second nested list item
