@@ -40,6 +40,9 @@ This site was built using [GitHub Pages](https://pages.github.com/).
 
 [Contribution guidelines for this project](docs/CONTRIBUTING.md)
 
+![image](https://github.com/a84801/Wiiki/assets/149081686/977c91b3-db42-4f21-a58b-f9c657867397)
+
+
 
 
 
