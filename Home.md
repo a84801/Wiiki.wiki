@@ -42,7 +42,7 @@ This site was built using [GitHub Pages](https://pages.github.com/).
 
 ![image](https://github.com/a84801/Wiiki/assets/149081686/977c91b3-db42-4f21-a58b-f9c657867397)
 
-Use "git status" to list all new or modified files that haven't yet been committed
+Use `git status` to list all new or modified files that haven't yet been committed
 
 
 
