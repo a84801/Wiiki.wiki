@@ -62,6 +62,8 @@ git commit
 
 - [ ] \(Optional) Open a followup issue
 
+@octocat 👍 This PR looks great - it's ready to merge! :shipit: 
+
 
 
 
