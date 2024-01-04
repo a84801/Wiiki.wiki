@@ -72,5 +72,3 @@ git commit
 
 >[!WARNING]
 > Critical content demanding immediate user attention due to potencial risks.
-
-- [ ] \(Optional) Open a followup issue
