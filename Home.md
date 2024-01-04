@@ -64,6 +64,9 @@ git commit
 
 @octocat 👍 This PR looks great - it's ready to merge! :shipit: 
 
+> [!NOTE]
+> Highlights information that users should take into account, even when skimming.
+
 Here is a simple footnote[^1].
 
 A footnote can also have multiple lines [^2].
