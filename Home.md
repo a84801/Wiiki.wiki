@@ -73,6 +73,7 @@ git commit
 >[!WARNING]
 > Critical content demanding immediate user attention due to potencial risks.
 
+
 Here is a simple footnote[^1].
 
 A footnote can also have multiple lines [^2].
